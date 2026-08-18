@@ -133,12 +133,7 @@ Try asking questions like:
 
 ## 👩‍💻 Author
 
-**Anjali Choudhary**  
-M.Sc Student | AI & GenAI Enthusiast  
+**Nigam Choudhary**  
+MCA Student | AI & GenAI Enthusiast  
 
-🔗 **LinkedIn:** [Anjali Choudhary](https://www.linkedin.com/in/anjali-choudhary-396904331)
-
-💻 **GitHub:** [Anjli-cdhry](https://github.com/Anjli-cdhry)
-
-⭐ If you find this project useful, consider giving the repository a star.
 
